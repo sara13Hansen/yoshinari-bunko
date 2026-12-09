@@ -1,0 +1,142 @@
+@charset "UTF-8";
+
+/* よしなり文庫 共通スタイル */
+
+:root {
+  --bg: #faf6ee;      /* 生成り色 */
+  --text: #3b2f2f;    /* こげ茶 */
+  --accent: #2f5d50;  /* 深緑 */
+  --line: #e2d8c3;
+  --row: #f2ebdc;     /* 表の縞模様 */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+h1, h2, h3,
+.site-title {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ヘッダー */
+.site-header {
+  border-bottom: 3px double var(--accent);
+  padding: 20px 0 12px;
+}
+
+.site-title {
+  display: inline-block;
+  font-size: 28px;
+  text-decoration: none;
+  letter-spacing: 0.1em;
+}
+
+.site-header nav ul {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.site-header nav a {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.site-header nav a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* 本文 */
+main {
+  padding: 24px 0 40px;
+}
+
+main h1 {
+  font-size: 26px;
+  margin: 0 0 16px;
+}
+
+main h2 {
+  font-size: 21px;
+  margin: 32px 0 12px;
+  padding-left: 10px;
+  border-left: 4px solid var(--accent);
+}
+
+a {
+  color: var(--accent);
+}
+
+.lead {
+  font-size: 17px;
+}
+
+.info {
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+/* 表 */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+th, td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+tr:nth-child(even) td {
+  background: var(--row);
+}
+
+/* フッター */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 16px 0 24px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
